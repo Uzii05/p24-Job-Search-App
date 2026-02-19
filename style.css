@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ea967f, #9863cc);
+    color: rgb(23, 22, 22);
+    text-align: center;
+}
+
+.app {
+    padding: 30px;
+}
+
+.search-box {
+    margin: 20px 0;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 250px;
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #ff9800;
+    color: white;
+    cursor: pointer;
+}
+
+.jobs {
+    margin-top: 30px;
+    display: grid;
+    gap: 20px;
+    justify-content: center;
+}
+
+.job-card {
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 15px;
+    width: 300px;
+    backdrop-filter: blur(10px);
+    text-align: left;
+}
+
+.job-card h3 {
+    margin: 0 0 5px 0;
+}
+
+.job-card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: white;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
